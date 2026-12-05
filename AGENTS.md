@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep content pages in TanStack file routes and shared site chrome in SiteShell; the scaffold's router must remain the navigation authority.
+- Isolate simulated AI, voice, and video adapters in src/services with typed contracts; the showcase must not imply real inference, audio, or message delivery.
+- Keep the chat as one in-memory UIMessage conversation rendered with AI Elements; no persistence is needed for the selected session-only experience.
+- Centralize visual tokens and motion in src/styles.css; use semantic tokens and the shared Button primitive for controls.
